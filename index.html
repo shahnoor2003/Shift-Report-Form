@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shift Report</title>
+<meta name="claude:search" content="End-of-shift report form for a wet-milling plant. Enter grind, down time, starch, slurry, oil and glucose values, then copy or send the finished text on WhatsApp.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Shift report</h1>
+<label>Shift<select id="shift"><option>Morning</option><option>Evening</option><option>Night</option></select></label>
+<label>Date<input id="date" type="date"></label>
+<label>Grind (tons)<input id="A" inputmode="decimal"></label>
+<label>Down time (hours, ya "Nill")<input id="B"></label>
+<h2>Production</h2>
+<label>Native starch (tons)<input id="C" inputmode="decimal"></label>
+<label>Native starch remarks<input id="RC"></label>
+<label>Modified starch (tons)<input id="D" inputmode="decimal"></label>
+<label>Modified starch remarks<input id="RD"></label>
+<h2>Slurry tankers</h2>
+<label>Modified<input id="M" inputmode="numeric"></label>
+<label>Native<input id="E" inputmode="numeric"></label>
+<h2>Oil and glucose</h2>
+<label>Oil filtered (cm)<input id="F" inputmode="decimal"></label>
+<label>Oil remarks<input id="RF"></label>
+<label>Glucose production (tons)<input id="G" inputmode="decimal"></label>
+<label>Glucose remarks<input id="RG"></label>
+<label>MOC production (tons)<input id="MRF" inputmode="decimal"></label>
+<label>Next shift engineer<input id="N"></label>
+<h2>Message</h2>
+<pre id="out"></pre>
+<a class="btn main" id="wa" target="_blank" rel="noopener">Send on WhatsApp</a>
+<button id="copy">Copy message</button>
+<button id="clear">Clear values</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
