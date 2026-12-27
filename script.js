@@ -16,13 +16,13 @@ Production
 Native Starch Production = ${v('C')} Tons${r('RC')}
 Modified Starch Production = ${v('D')} Tons${r('RD')}
 
-Slurry Details
-Slurry tanker (Modified) = ${v('M')}
-Slurry tanker (Native) = ${v('E')}
-
 MOC Production = ${v('MRF')} tons
 Oil Production = ${oil} tons${r('RF')}
 Glucose production = ${v('G')} tons${r('RG')}
+
+Slurry Tanker Details
+Slurry tanker (Modified) = ${v('M')}
+Slurry tanker (Native) = ${v('E')}
 
 Next shift Engineer: \n${v('N')}`;
   $('out').textContent=msg;
